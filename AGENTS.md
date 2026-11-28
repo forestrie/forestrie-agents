@@ -21,10 +21,10 @@ rules through those two channels. This file is for changing this repo.
 | [mandate](https://github.com/forestrie/mandate) | public | BYOK operator UI and delegation | [mandate](https://github.com/forestrie/mandate/blob/main/docs/rules.md) | [arc-mandate](./arc-context/arc-mandate/SKILL.md) |
 | [forest-1](https://github.com/forestrie/forest-1) | private | GKE platform (Terraform + Flux) | [forest-1](https://github.com/forestrie/forest-1/blob/main/docs/rules.md) | [arc-infra](./arc-context/arc-infra/SKILL.md) |
 | [arbor-flux](https://github.com/forestrie/arbor-flux) | private | GitOps manifests | [arbor-flux](https://github.com/forestrie/arbor-flux/blob/main/docs/rules.md) | [arc-infra](./arc-context/arc-infra/SKILL.md) |
-| [devdocs](https://github.com/forestrie/devdocs) | private | ADRs, ARCs, runbooks | [platform](./rules-of-the-road/platform.md) only | [arc-company](./arc-context/arc-company/SKILL.md) |
-| [protocol](https://github.com/forestrie/protocol) | public | Protocol spec, glossary, platform rules (`P1`–`P17`) | owns platform | — |
+| [devdocs](https://github.com/forestrie/devdocs) | private | ADRs, ARCs, runbooks | [platform](https://github.com/forestrie/protocol/blob/main/rules/platform.md) only | [arc-company](./arc-context/arc-company/SKILL.md) |
+| [protocol](https://github.com/forestrie/protocol) | public | Protocol spec, glossary, platform rules (`P1`–`P18`) | owns platform | — |
 | [product](https://github.com/forestrie/product) | private | Briefs, decks, product intent | — | [arc-company](./arc-context/arc-company/SKILL.md) |
-| [work](https://github.com/forestrie/work) | private | Plans and status snapshots for every repo | [platform](./rules-of-the-road/platform.md) | — |
+| [work](https://github.com/forestrie/work) | private | Plans and status snapshots for every repo | [platform](https://github.com/forestrie/protocol/blob/main/rules/platform.md) | — |
 
 Every row has a [sync manifest](./sync/). Document layout, ids and
 frontmatter for all of them: [docs-layout](./workflow/rules/docs-layout/SKILL.md)
