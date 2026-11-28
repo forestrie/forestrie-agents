@@ -53,7 +53,7 @@ these paths locally.
 | Topic | Path |
 |-------|------|
 | Agent router | [AGENTS.md](https://github.com/forestrie/arbor/blob/main/AGENTS.md) |
-| Service layout | [docs/agents/services.md](https://github.com/forestrie/arbor/blob/main/docs/agents/services.md) |
+| Service layout | [AGENTS.md](https://github.com/forestrie/arbor/blob/main/AGENTS.md) |
 | Platform ADRs (stubs) | [docs/adr/](https://github.com/forestrie/arbor/tree/main/docs/adr) — canonical in devdocs |
 | Ops runbooks | [devdocs/ops/](https://github.com/forestrie/devdocs/tree/main/ops) |
 

@@ -29,8 +29,9 @@ and each repo's rules move into its own `docs/rules.md` as that repo is
 normalised. A repo that has moved commits a `dox digest` of both as
 `.claude/rules/rules-of-the-road.md` and no longer syncs anything from here.
 
-Moved: mandate (`M#`), arbor-flux (`FX#`). The files below are for repos
-that have not moved yet; this directory goes when the last one moves.
+Moved: mandate (`M#`), arbor-flux (`FX#`), forest-1 (`F#`), univocity-tools
+(`T#`), arbor (`A#`), univocity (`U#`). The files below are for canopy, the
+last repo still to move; this directory goes when it does.
 
 ## A rules source for the committed layer
 
@@ -49,11 +50,7 @@ uses relative links, and it is never copied.
 | File | Scope |
 |------|-------|
 | [platform.md](./platform.md) | **General** — cross-repo invariants (load always) |
-| [arbor.md](./arbor.md) | Go services: ranger, sealer, custodian, sharder |
 | [canopy.md](./canopy.md) | Cloudflare Workers: SCRAPI, ingress DO, x402, delegation |
-| [univocity.md](./univocity.md) | Solidity on-chain contracts |
-| [univocity-tools.md](./univocity-tools.md) | Bun/TS CLIs (Cart, deploy) |
-| [forest-1.md](./forest-1.md) | GKE Terraform + cluster provisioning |
 
 ## Rules for the rules
 
