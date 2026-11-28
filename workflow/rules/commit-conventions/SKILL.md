@@ -15,4 +15,4 @@ Applies to Forestrie org repositories.
 - Use only the repository's configured git user as the commit author
 
 **univocity-tools** additionally uses [Conventional Commits](https://www.conventionalcommits.org/)
-with title ≤100 chars — follow that repo's AGENTS.md when working there.
+types (`type(scope): subject`); the limits above apply unchanged.

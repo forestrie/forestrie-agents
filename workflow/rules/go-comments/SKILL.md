@@ -20,7 +20,7 @@ user-invocable: false
    primary consumers.
 3. **Exported symbols** need doc comments. Follow standard Go conventions.
 4. **Do not duplicate** devdocs ADR/ARC prose — link
-   [devdocs](https://github.com/forestrie/devdocs) and repo `docs/agents/`.
+   [devdocs](https://github.com/forestrie/devdocs) and the repo's `docs/`.
 
 ## Key signposts
 

@@ -15,11 +15,11 @@ rules through those two channels. This file is for changing this repo.
 | Repo | Visibility | What | Rules of the road | Glossary skill |
 |------|------------|------|-------------------|----------------|
 | [canopy](https://github.com/forestrie/canopy) | public | SCRAPI Workers API | [canopy](./rules-of-the-road/canopy.md) | [arc-canopy](./arc-context/arc-canopy/SKILL.md) |
-| [arbor](https://github.com/forestrie/arbor) | public | Go services on GKE | [arbor](./rules-of-the-road/arbor.md) | [arc-arbor](./arc-context/arc-arbor/SKILL.md) |
-| [univocity](https://github.com/forestrie/univocity) | public | On-chain checkpoint contracts | [univocity](./rules-of-the-road/univocity.md) | [arc-univocity](./arc-context/arc-univocity/SKILL.md) |
-| [univocity-tools](https://github.com/forestrie/univocity-tools) | public | Contract build and deploy CLIs | [univocity-tools](./rules-of-the-road/univocity-tools.md) | [arc-tools](./arc-context/arc-tools/SKILL.md) |
+| [arbor](https://github.com/forestrie/arbor) | public | Go services on GKE | [arbor](https://github.com/forestrie/arbor/blob/main/docs/rules.md) | [arc-arbor](./arc-context/arc-arbor/SKILL.md) |
+| [univocity](https://github.com/forestrie/univocity) | public | On-chain checkpoint contracts | [univocity](https://github.com/forestrie/univocity/blob/main/docs/rules.md) | [arc-univocity](./arc-context/arc-univocity/SKILL.md) |
+| [univocity-tools](https://github.com/forestrie/univocity-tools) | public | Contract build and deploy CLIs | [univocity-tools](https://github.com/forestrie/univocity-tools/blob/main/docs/rules.md) | [arc-tools](./arc-context/arc-tools/SKILL.md) |
 | [mandate](https://github.com/forestrie/mandate) | public | BYOK operator UI and delegation | [mandate](https://github.com/forestrie/mandate/blob/main/docs/rules.md) | [arc-mandate](./arc-context/arc-mandate/SKILL.md) |
-| [forest-1](https://github.com/forestrie/forest-1) | private | GKE platform (Terraform + Flux) | [forest-1](./rules-of-the-road/forest-1.md) | [arc-infra](./arc-context/arc-infra/SKILL.md) |
+| [forest-1](https://github.com/forestrie/forest-1) | private | GKE platform (Terraform + Flux) | [forest-1](https://github.com/forestrie/forest-1/blob/main/docs/rules.md) | [arc-infra](./arc-context/arc-infra/SKILL.md) |
 | [arbor-flux](https://github.com/forestrie/arbor-flux) | private | GitOps manifests | [arbor-flux](https://github.com/forestrie/arbor-flux/blob/main/docs/rules.md) | [arc-infra](./arc-context/arc-infra/SKILL.md) |
 | [devdocs](https://github.com/forestrie/devdocs) | private | ADRs, ARCs, runbooks | [platform](./rules-of-the-road/platform.md) only | [arc-company](./arc-context/arc-company/SKILL.md) |
 | [protocol](https://github.com/forestrie/protocol) | public | Protocol spec, glossary, platform rules (`P1`–`P17`) | owns platform | — |
