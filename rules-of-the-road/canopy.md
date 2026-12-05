@@ -31,8 +31,10 @@ ADR-0071), under the session key its `cnf` claim names, after the endorsement
 itself verifies under the `grantData` root, UV per
 `GF_REQUIRES_USER_VERIFICATION`, within its `[nbf, exp)` window. The (kid
 binding, verify key) pair comes from exactly ONE source; a present-but-invalid
-endorsement, or one anywhere but protected `kcwt` (`kcwt` unprotected, or the
-retired `-65801` in either header), is a 403 and never falls back.
+endorsement, or the retired `-65801` in the protected header, is a 403 and
+never falls back. An entry's unprotected header is never read: a `kcwt`,
+`-65801` or WebAuthn envelope there confers nothing and is ignored (protocol
+ADR-0077).
 **canopy admission is the enforcement point for who may sign a leaf, for every
 custody shape** — nothing downstream (ranger, sealer, publisher, univocity)
 re-checks a leaf signer, and a client-side pre-flight (e.g. the thinker DO)
